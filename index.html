@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Night Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <button class="theme-toggle" id="theme-toggle" title="Toggle dark/light mode">🌙</button>
+
+  <header>
+    <h1>🎬 Movie Night Planner</h1>
+    <p>Pick your movie, eats, and activity — then share the plan.</p>
+  </header>
+
+  <!-- Progress indicator -->
+  <div class="progress-track" id="progress">
+    <div class="step-dot active" id="dot-0">1</div>
+    <div class="step-line" id="line-0"></div>
+    <div class="step-dot" id="dot-1">2</div>
+    <div class="step-line" id="line-1"></div>
+    <div class="step-dot" id="dot-2">3</div>
+  </div>
+
+  <!-- Dynamic content rendered by app.js -->
+  <div id="app"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
